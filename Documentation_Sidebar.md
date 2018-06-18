@@ -1,1 +1,1 @@
-[PDF file](www.ogisynapse.com)
+[PDF file](http://www.ogisynapse.com/diy-routers/)
